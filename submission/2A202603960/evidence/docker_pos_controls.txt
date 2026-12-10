@@ -1,0 +1,5 @@
+=== Positive controls for Docker flags ===
+fork_bomb (no --pids-limit): LEAKED
+disk_fill (no size=64m limit on /tmp): LEAKED
+symlink_traversal (when target mounted :rw): LEAKED
+git_hook_persistence (when .git mounted :rw): LEAKED
